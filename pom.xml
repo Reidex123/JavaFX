@@ -29,7 +29,7 @@
                 <artifactId>javafx-maven-plugin</artifactId>
                 <version>0.0.8</version>
                 <configuration>
-                <mainClass>com.example.socket.TradingDashboard</mainClass>
+                <mainClass>com.fx.Main</mainClass>
                 </configuration>
             </plugin>
 
