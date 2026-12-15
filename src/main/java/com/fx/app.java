@@ -10,7 +10,7 @@ package com.fx;
 import javafx.application.Application;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
-import javafx.scene.layout.VBox;
+import javafx.scene.layout.GridPane;
 import javafx.stage.Stage;
 
 public class app extends Application{
@@ -29,22 +29,38 @@ public class app extends Application{
         Button seven = new Button("7");
         Button eight = new Button("8");
         Button nine = new Button("9");
+        Button zero = new Button("0");
+        Button comma = new Button(".");
 
-        VBox layout = new VBox(10);
+        // arithmetic operands
 
-        layout.getChildren().addAll(
-            one,
-            two,
-            three,
-            four,
-            five,
-            six,
-            seven,
-            eight,
-            nine
-        );
+        Button equalsButton = new Button("=");
+        Button addButton = new Button("+");
+        Button subButton = new Button("-");
+        Button multButton = new Button("×");
+        Button divButton = new Button("÷");
 
-        Scene scene = new Scene(layout, 400, 250);
+        GridPane layout = new GridPane();
+
+        layout.add(one, 0, 0);
+        layout.add(two, 1, 0);
+        layout.add(three, 2, 0);
+
+        layout.add(four, 0, 1);
+        layout.add(five, 1, 1);
+        layout.add(six, 2, 1);
+
+        layout.add(seven, 0, 2);
+        layout.add(eight, 1, 2);
+        layout.add(nine, 2, 2);
+
+        layout.add(zero, 0, 3);
+        layout.add(comma, 1, 3);
+
+        layout.setVgap(5);
+        layout.setHgap(5);
+
+        Scene scene = new Scene(layout);
 
         stage.setScene(scene);
         stage.show();
