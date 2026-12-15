@@ -8,6 +8,8 @@
 package com.fx;
 
 import javafx.application.Application;
+import javafx.geometry.Insets;
+import javafx.geometry.Pos;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
 import javafx.scene.layout.GridPane;
@@ -32,6 +34,40 @@ public class app extends Application{
         Button zero = new Button("0");
         Button comma = new Button(".");
 
+        one.setStyle(
+            "-fx-padding: 30px 30px;"
+        );
+        two.setStyle(
+            "-fx-padding: 30px 30px;"
+        );
+        three.setStyle(
+            "-fx-padding: 30px 30px;"
+        );
+        four.setStyle(
+            "-fx-padding: 30px 30px;"
+        );
+        five.setStyle(
+            "-fx-padding: 30px 30px;"
+        );
+        six.setStyle(
+            "-fx-padding: 30px 30px;"
+        );
+        seven.setStyle(
+            "-fx-padding: 30px 30px;"
+        );
+        eight.setStyle(
+            "-fx-padding: 30px 30px;"
+        );
+        nine.setStyle(
+            "-fx-padding: 30px 30px;"
+        );
+        zero.setStyle(
+            "-fx-padding: 30px 30px;"
+        );
+        comma.setStyle(
+            "-fx-padding: 30px 30px;"
+        );
+
         // arithmetic operands
 
         Button equalsButton = new Button("=");
@@ -40,27 +76,51 @@ public class app extends Application{
         Button multButton = new Button("×");
         Button divButton = new Button("÷");
 
+        equalsButton.setStyle(
+            "-fx-padding: 30px 30px;"
+        );
+        addButton.setStyle(
+            "-fx-padding: 30px 30px;"
+        );
+        subButton.setStyle(
+            "-fx-padding: 30px 30px;"
+        );
+        divButton.setStyle(
+            "-fx-padding: 30px 30px;"
+        );
+        multButton.setStyle(
+            "-fx-padding: 30px 30px;"
+        );
+
         GridPane layout = new GridPane();
 
         layout.add(one, 0, 0);
         layout.add(two, 1, 0);
         layout.add(three, 2, 0);
+        layout.add(divButton, 3, 0);
 
         layout.add(four, 0, 1);
         layout.add(five, 1, 1);
         layout.add(six, 2, 1);
+        layout.add(multButton, 3, 1);
 
         layout.add(seven, 0, 2);
         layout.add(eight, 1, 2);
         layout.add(nine, 2, 2);
+        layout.add(subButton, 3, 2);
 
         layout.add(zero, 0, 3);
         layout.add(comma, 1, 3);
+        layout.add(equalsButton, 2, 3);
+        layout.add(addButton, 3, 3);
 
         layout.setVgap(5);
         layout.setHgap(5);
+        layout.setPadding(new Insets(2.5, 2.5, 2.5, 2.5));
 
-        Scene scene = new Scene(layout);
+        layout.setAlignment(Pos.BOTTOM_LEFT);
+
+        Scene scene = new Scene(layout, 300, 400);
 
         stage.setScene(scene);
         stage.show();
