@@ -39,6 +39,10 @@ public class app extends Application{
         // Text field for the calculator
         TextField textField = new TextField();
 
+        textField.setStyle(
+            "-fx-padding: 30px 40px;"
+        );
+
         one.setStyle(
             "-fx-padding: 30px 30px;"
         );
@@ -133,7 +137,7 @@ public class app extends Application{
 
         finalLayout.getChildren().addAll(screen, layout);
 
-        Scene scene = new Scene(layout);
+        Scene scene = new Scene(finalLayout);
 
         stage.setScene(scene);
         stage.show();
