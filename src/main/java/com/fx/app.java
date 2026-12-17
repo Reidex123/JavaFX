@@ -2,7 +2,7 @@
  * Fundamentals of JavaFX
  * Building a simple calculator
  * @author Koketso
- * @version 1.0.1
+ * @version 1.1.3
  */
 
 package com.fx;
@@ -98,7 +98,10 @@ public class app extends Application{
         );
 
         GridPane layout = new GridPane();
+        GridPane screen = new GridPane();
         
+        screen.add(textField, 0, 0);
+        screen.setAlignment(Pos.TOP_LEFT);
 
         layout.add(one, 0, 0);
         layout.add(two, 1, 0);
@@ -125,6 +128,10 @@ public class app extends Application{
         layout.setPadding(new Insets(2.5, 2.5, 2.5, 2.5));
 
         layout.setAlignment(Pos.BOTTOM_LEFT);
+
+        VBox finalLayout = new VBox();
+
+        finalLayout.getChildren().addAll(screen, layout);
 
         Scene scene = new Scene(layout);
 
