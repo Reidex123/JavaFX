@@ -12,7 +12,9 @@ import javafx.geometry.Insets;
 import javafx.geometry.Pos;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
+import javafx.scene.control.TextField;
 import javafx.scene.layout.GridPane;
+import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
 
 public class app extends Application{
@@ -33,6 +35,9 @@ public class app extends Application{
         Button nine = new Button("9");
         Button zero = new Button("0");
         Button comma = new Button(".");
+
+        // Text field for the calculator
+        TextField textField = new TextField();
 
         one.setStyle(
             "-fx-padding: 30px 30px;"
@@ -93,6 +98,7 @@ public class app extends Application{
         );
 
         GridPane layout = new GridPane();
+        
 
         layout.add(one, 0, 0);
         layout.add(two, 1, 0);
@@ -120,7 +126,7 @@ public class app extends Application{
 
         layout.setAlignment(Pos.BOTTOM_LEFT);
 
-        Scene scene = new Scene(layout, 300, 400);
+        Scene scene = new Scene(layout);
 
         stage.setScene(scene);
         stage.show();
