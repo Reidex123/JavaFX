@@ -99,35 +99,35 @@ public class app extends Application{
 
         GridPane layout = new GridPane();
         
-        layout.add(textField, 0, 0);
 
-        layout.add(one, 0, 1);
-        layout.add(two, 1, 1);
-        layout.add(three, 2, 1);
-        layout.add(divButton, 3, 1);
+        layout.add(one, 0, 0);
+        layout.add(two, 1, 0);
+        layout.add(three, 2, 0);
+        layout.add(divButton, 3, 0);
 
-        layout.add(four, 0, 2);
-        layout.add(five, 1, 2);
-        layout.add(six, 2, 2);
-        layout.add(multButton, 3, 2);
+        layout.add(four, 0, 1);
+        layout.add(five, 1, 1);
+        layout.add(six, 2, 1);
+        layout.add(multButton, 3, 1);
 
-        layout.add(seven, 0, 3);
-        layout.add(eight, 1, 3);
-        layout.add(nine, 2, 3);
-        layout.add(subButton, 3, 3);
+        layout.add(seven, 0, 2);
+        layout.add(eight, 1, 2);
+        layout.add(nine, 2, 2);
+        layout.add(subButton, 3, 2);
 
-        layout.add(zero, 0, 4);
-        layout.add(comma, 1, 4);
-        layout.add(equalsButton, 2, 4);
-        layout.add(addButton, 3, 4);
+        layout.add(zero, 0, 3);
+        layout.add(comma, 1, 3);
+        layout.add(equalsButton, 2, 3);
+        layout.add(addButton, 3, 3);
 
         layout.setVgap(5);
         layout.setHgap(5);
         layout.setPadding(new Insets(2.5, 2.5, 2.5, 2.5));
 
+        layout.setAlignment(Pos.BOTTOM_LEFT);
+
         Scene scene = new Scene(layout);
 
-        stage.setResizable(false);
         stage.setScene(scene);
         stage.show();
     }
