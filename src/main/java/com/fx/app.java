@@ -132,7 +132,7 @@ public class app extends Application{
         layout.setPadding(new Insets(2.5, 2.5, 2.5, 2.5));
 
         layout.setAlignment(Pos.BOTTOM_LEFT);
-
+        // final layout of the application 
         VBox finalLayout = new VBox();
 
         finalLayout.getChildren().addAll(screen, layout);
